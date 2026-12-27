@@ -1,14 +1,14 @@
-# Between the Lines ✨
+# Between the Lines 
 
 *A little space for the words we never say aloud.*
 
 Between the Lines is a personal poetry collection and community platform where emotions find their words. It brings together original poetry, thoughtful writing and a space for readers to share their own creations.
 
-## 🌷 About the Project
+##  About the Project
 
 Between the Lines is designed to be a peaceful digital space for poetry lovers. Readers can explore poems, discover different categories, connect with writers and share their own words.
 
-## ✨ Features
+##  Features
 
 - **Poetry Collection:** Explore a collection of original poems.
 - **Categories:** Discover poetry based on different themes and emotions.
@@ -19,7 +19,7 @@ Between the Lines is designed to be a peaceful digital space for poetry lovers. 
 - **Bookmarks & Likes:** Save and appreciate your favourite poems.
 - **Responsive Design:** Enjoy the experience across devices.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Frontend**
 - React.js
@@ -38,7 +38,7 @@ Between the Lines is designed to be a peaceful digital space for poetry lovers. 
 - GitHub
 - VS Code
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the repository
 
@@ -81,11 +81,11 @@ npm run dev
 npm run build
 ```
 
-## 📁 Project Purpose
+##  Project Purpose
 
 This project aims to create more than just a poetry website. It is a space where personal expression meets community, allowing words and emotions to connect people.
 
-## 👩‍💻 Author
+##  Author
 
 **Nasreen Shaik**
 
